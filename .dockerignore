@@ -1,0 +1,12 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+data/raw
+data/*.db
+data/*.log
+shots
+docs
+README.md
+run.ps1
