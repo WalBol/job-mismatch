@@ -1,4 +1,4 @@
-# Kerja Mismatch
+# Job Mismatch
 
 **Malaysia's skills mismatch, in data.** An open-data project on
 skills-related underemployment: tertiary-educated Malaysians working in jobs
@@ -55,7 +55,7 @@ All data is open: DOSM is CC BY 4.0; BNM data follows its terms of use.
 
 ## Stack
 
-- Python ETL (pandas, requests) → SQLite (`data/kerja_mismatch.db.gz`, ~0.1 MB)
+- Python ETL (pandas, requests) → SQLite (`data/job_mismatch.db.gz`, ~0.1 MB)
 - Streamlit + Plotly
 - Custom CSS with Inter/Poppins and a teal theme
 - Streamlit Community Cloud / Docker ready
@@ -81,7 +81,7 @@ Or use `.\run.ps1` (defaults to port 8502).
 
 1. Push this repo to GitHub.
 2. <https://share.streamlit.io> → **Create app**.
-3. Repository `WalBol/kerja-mismatch`, branch `master`, main file `streamlit_app.py`.
+3. Repository `WalBol/job-mismatch`, branch `master`, main file `streamlit_app.py`.
 4. Deploy.
 
 The database is shipped compressed and restored automatically on first run.
@@ -89,8 +89,8 @@ The database is shipped compressed and restored automatically on first run.
 ### Docker
 
 ```powershell
-docker build -t kerja-mismatch .
-docker run --rm -p 8502:8501 kerja-mismatch
+docker build -t job-mismatch .
+docker run --rm -p 8502:8501 job-mismatch
 ```
 
 ## Caveats

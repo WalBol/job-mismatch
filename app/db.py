@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "data" / "kerja_mismatch.db"
+DB_PATH = ROOT / "data" / "job_mismatch.db"
 
 
 def connect() -> sqlite3.Connection:

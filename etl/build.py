@@ -1,4 +1,4 @@
-"""Build the Kerja Mismatch SQLite database from OpenDOSM + BNM."""
+"""Build the Job Mismatch SQLite database from OpenDOSM + BNM."""
 from __future__ import annotations
 
 import gzip
@@ -10,8 +10,8 @@ import pandas as pd
 from . import sources
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "data" / "kerja_mismatch.db"
-GZ_PATH = ROOT / "data" / "kerja_mismatch.db.gz"
+DB_PATH = ROOT / "data" / "job_mismatch.db"
+GZ_PATH = ROOT / "data" / "job_mismatch.db.gz"
 
 
 def log(message: str) -> None:

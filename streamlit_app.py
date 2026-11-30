@@ -1,4 +1,4 @@
-"""Kerja Mismatch — Malaysia's skills mismatch, in data.
+"""Job Mismatch — Malaysia's skills mismatch, in data.
 
 Run: streamlit run streamlit_app.py
 """
@@ -15,7 +15,7 @@ from app import queries
 from app.bootstrap import ensure_db
 
 st.set_page_config(
-    page_title="Kerja Mismatch",
+    page_title="Job Mismatch",
     page_icon="🇲🇾",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -233,7 +233,7 @@ def chart_base(fig: go.Figure, height: int = 320, y_title: str = "") -> go.Figur
 # ------------------------------- sidebar -------------------------------
 
 with st.sidebar:
-    st.markdown("## Kerja Mismatch")
+    st.markdown("## Job Mismatch")
     st.caption(T("Malaysia's skills mismatch, in data", "Ketidakpadanan kemahiran Malaysia, dalam data"))
 
     lang_choice = st.radio(
@@ -766,9 +766,9 @@ def page_about() -> None:
     st.title(T("How this is measured", "Bagaimana ini diukur"))
     st.write(
         T(
-            "Kerja Mismatch is an open-data project about skills-related underemployment in Malaysia: people with tertiary "
+            "Job Mismatch is an open-data project about skills-related underemployment in Malaysia: people with tertiary "
             "education working in jobs that do not use their qualifications.",
-            "Kerja Mismatch ialah projek data terbuka tentang bawah guna berkaitan kemahiran di Malaysia: individu berpendidikan "
+            "Job Mismatch ialah projek data terbuka tentang bawah guna berkaitan kemahiran di Malaysia: individu berpendidikan "
             "tertier yang bekerja dalam pekerjaan yang tidak menggunakan kelulusan mereka.",
         )
     )

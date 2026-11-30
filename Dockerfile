@@ -14,10 +14,10 @@ COPY etl ./etl
 COPY scripts ./scripts
 COPY streamlit_app.py ./
 COPY .streamlit ./.streamlit
-COPY data/kerja_mismatch.db.gz ./data/kerja_mismatch.db.gz
+COPY data/job_mismatch.db.gz ./data/job_mismatch.db.gz
 
-RUN gunzip -c data/kerja_mismatch.db.gz > data/kerja_mismatch.db \
-    && rm data/kerja_mismatch.db.gz \
+RUN gunzip -c data/job_mismatch.db.gz > data/job_mismatch.db \
+    && rm data/job_mismatch.db.gz \
     && useradd --create-home --uid 10001 appuser \
     && chown -R appuser:appuser /app
 

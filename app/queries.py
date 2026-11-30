@@ -1,4 +1,4 @@
-"""Read-only queries for the Kerja Mismatch app."""
+﻿"""Read-only queries for the Job Mismatch app."""
 from __future__ import annotations
 
 import pandas as pd
@@ -107,3 +107,4 @@ def lfs_state() -> pd.DataFrame:
 
 def opr_series() -> pd.DataFrame:
     return frame("SELECT date, rate FROM opr ORDER BY date")
+

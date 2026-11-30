@@ -6,8 +6,8 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "data" / "kerja_mismatch.db"
-GZ = ROOT / "data" / "kerja_mismatch.db.gz"
+DB = ROOT / "data" / "job_mismatch.db"
+GZ = ROOT / "data" / "job_mismatch.db.gz"
 
 
 def ensure_db() -> Path:

@@ -6,8 +6,8 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB = ROOT / "data" / "kerja_mismatch.db"
-GZ = ROOT / "data" / "kerja_mismatch.db.gz"
+DB = ROOT / "data" / "job_mismatch.db"
+GZ = ROOT / "data" / "job_mismatch.db.gz"
 
 
 def main() -> None:
@@ -15,7 +15,7 @@ def main() -> None:
         print(f"database exists: {DB}")
         return
     if not GZ.exists():
-        raise SystemExit("missing data/kerja_mismatch.db.gz; run python -m etl.build")
+        raise SystemExit("missing data/job_mismatch.db.gz; run python -m etl.build")
     DB.parent.mkdir(parents=True, exist_ok=True)
     with gzip.open(GZ, "rb") as src, DB.open("wb") as dst:
         shutil.copyfileobj(src, dst)
